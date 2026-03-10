@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script
+      src="https://code.jquery.com/ui/1.14.1/jquery-ui.min.js"
+      integrity="sha256-AlTido85uXPlSyyaZNsjJXeCs07eSv3r43kyCVc8ChI="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://code.jquery.com/ui/1.14.1/jquery-ui.min.js"
+      integrity="sha256-AlTido85uXPlSyyaZNsjJXeCs07eSv3r43kyCVc8ChI="
+      crossorigin="anonymous"
+    ></script>
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <link href="styles.css" rel="stylesheet" >
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    >
+    <title>Travel HQ</title>
+  </head>
+  <body>
+    <nav class="navbar px-3 sticky-top bg-white">
+      <h3 class="logo">Travel HQ</h3>
+      <a href="#about">About</a>
+      <a href="#get-user-info">Sign Up</a>
+      <a href="#get-location">Discover</a>
+      <h3 id="greeting">Hello, Guest</h3>
+    </nav>
+
+    
+    <div
+      id="carouselExampleControls"
+      class="carousel slide"
+      data-ride="carousel"
+    >
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <!-- Image credit to unsplash -->
+          <img
+            class="d-block w-100 carousel-img"
+            src="https://images.unsplash.com/photo-1682685797208-c741d58c2eff?q=80&w=2340&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="First slide"
+          >
+        </div>
+        <div class="carousel-item">
+          <!-- Image credit to unsplash -->
+          <img
+            class="d-block w-100 carousel-img"
+            src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=2340&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Second slide"
+          >
+        </div>
+        <div class="carousel-item">
+          <!-- Image credit to unsplash -->
+          <img
+            class="d-block w-100 carousel-img"
+            src="https://images.unsplash.com/photo-1642037137637-ee81baa73efa?q=80&w=2232&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Third slide"
+          >
+        </div>
+      </div>
+      <a
+        class="carousel-control-prev"
+        href="#carouselExampleControls"
+        role="button"
+        data-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only" hidden>Previous</span>
+      </a>
+      <a
+        class="carousel-control-next"
+        href="#carouselExampleControls"
+        role="button"
+        data-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only" hidden>Next</span>
+      </a>
+    </div>
+
+    <div id="about">
+      <h4>Why Travel HQ?</h4>
+      <div>
+        <p>
+          Welcome to Travel HQ, and thanks for stopping by. Here we believe that
+          embarking on your next adventure should be just that. Embarking on
+          your adventure. No need to stress about planning - we handle all that
+          for you, so all you need to do is get excited! (Okay, and maybe a
+          little packing too - we can't do that one for you.) Take a look at
+          some of our destination photos below to inspire your next trip!
+        </p>
+      </div>
+
+      <h4>Travel Guides</h4>
+      <div>
+        <p>
+          Our professional travel experts will help you plan everything down to
+          the letter for your trip. Whether its booking a flight, or finding the
+          best rate on that luxury hotel - our experts are skilled and
+          experienced and will create that perfect vacation for you. You can
+          trust you will always be in good hands with our one-on-one,
+          <span class="fst-italic">100% human</span> Travel HQ Travel Expert.
+        </p>
+      </div>
+      <h4>Hotels, Dining, and More!</h4>
+      <div>
+        <p>
+          With Travel HQ, make every journey incredible. Don't stress over
+          finding the perfect hotels, restaurants, and transportation. We got
+          you! Let us guide you to the hotels, experiences, and eateries that
+          turn great vacations into unforgettable ones! We'll handle all the
+          planning so you can spend more time on what really matters.
+        </p>
+      </div>
+      <h4>Follow us on Social Media</h4>
+      <div>
+        <p>
+          If you can't get enough of Travel HQ, find us on social media! We'd
+          love to see you there!
+        </p>
+      </div>
+    </div>
+
+    <div id="get-location" class="text-center">
+      <h4>Can't Decide Where to go Next?</h4>
+      <p>
+        Let us help you - select a location and we'll show you some gorgeous
+        options
+      </p>
+
+      <form class="d-flex justify-content-around">
+        <select id="destination-selection" name="destination-selection">
+          <option disabled selected>Choose a Destination...</option>
+          <option value="Japan">Japan</option>
+          <option value="Dubai">Dubai</option>
+          <option value="Spain">Spain</option>
+          <option value="Greece">Greece</option>
+          <option value="Germany">Germany</option>
+          <option value="Italy">Italy</option>
+          <option value="Thailand">Thailand</option>
+          <option value="China">China</option>
+          <option value="Norway">Norway</option>
+          <option value="Brazil">Brazil</option>
+        </select>
+
+        <button id="destination-submit" class="btn btn-danger" type="button">
+          Show me!
+        </button>
+      </form>
+
+      <div id="results" class="d-flex"></div>
+    </div>
+
+    <div id="get-user-info" class="p-5">
+      <h4 class="text-center">Sign Up!</h4>
+      <form id="user-info-form" class="d-flex flex-column">
+        <label for="user-name" class="fw-bold">Name:</label>
+        <input type="text" id="user-name" placeholder="John" class="mb-3">
+        <label for="user-number" class="fw-bold">Phone Number:</label>
+        <input
+          type="tel"
+          id="user-number"
+          placeholder="XXX - XXX - XXXX"
+          class="mb-3"
+        >
+        <label for="user-email" class="fw-bold">Email:</label>
+        <input
+          type="email"
+          id="user-email"
+          placeholder="johndoe@asu.edu"
+          class="mb-3"
+        >
+        <button id="user-submit" class="btn btn-danger" type="submit">
+          Sign Up!
+        </button>
+      </form>
+    </div>
+
+    <footer class="navbar nav px-5 py-3 h-25 bg-danger mt-5">
+      <p class="mb-0">Travel HQ &copy; 2025</p>
+      <a href="https://x.com/" target="_blank">Twitter</a>
+      <a href="https://instagram.com/" target="_blank">Instagram</a>
+      <a href="https://Youtube.com/" target="_blank">Youtube</a>
+    </footer>
+  </body>
+</html>
